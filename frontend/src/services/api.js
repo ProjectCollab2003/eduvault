@@ -134,6 +134,7 @@ export const usersApi = {
 export const materialsApi = {
   async getCategories() { return request("/materials/categories"); },
   async getById(id) { return request(`/materials/${id}`); },
+  getDownloadUrl(id) { return `${API_BASE}/materials/${id}/file`; },
   async getRecent(limit = 6) {
     return request(`/materials/recent?limit=${limit}`);
   },
