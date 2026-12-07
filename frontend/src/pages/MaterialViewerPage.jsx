@@ -37,7 +37,7 @@ export default function MaterialViewerPage() {
 
   const download = () => {
     const anchor = document.createElement("a");
-    anchor.href = `/api/materials/${material.material_id}/file`;
+    anchor.href = materialsApi.getDownloadUrl(material.material_id);
     anchor.download = "";
     anchor.rel = "noopener";
     document.body.appendChild(anchor);
